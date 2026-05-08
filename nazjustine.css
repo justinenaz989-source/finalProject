@@ -1,0 +1,78 @@
+:root {
+  --primary: #2563eb;
+  --danger: #dc2626;
+  --bg: #f1f5f9;
+}
+
+body {
+  font-family: "Segoe UI", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0, 1);
+  text-align: center;
+}
+
+.product-emoji {
+  font-size: 3rem;
+}
+
+.cart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.badge {
+  background: var(--danger);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  width: 100%;
+  margin-top: 10px;
+}
+.btn-danger {
+  background: var(--danger);
+  color: white;
+  width: 100%;
+}
+button:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+.qty-btn {
+  background: #e2e8f0;
+  padding: 2px 10px;
+  margin: 0 5px;
+}

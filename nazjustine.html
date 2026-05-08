@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Websystem 1 - Final Project</title>
+    <link rel="stylesheet" href="nazjustine.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My Simple Shop <span id="cart-badge" class="badge">0</span></h1>
+    </header>
+
+    <div class="container">
+      <main>
+        <h2>Available Products</h2>
+        <div id="product-list" class="products-grid"></div>
+      </main>
+
+      <aside class="cart-container">
+        <h2>My Cart</h2>
+        <div id="cart-content"></div>
+
+        <div class="cart-summary">
+          <p>
+            <strong>Total: $<span id="cart-total">0.00</span></strong>
+          </p>
+          <button id="clear-cart" class="btn-danger">Clear Cart</button>
+          <button id="checkout-btn" class="btn-primary">Checkout</button>
+        </div>
+      </aside>
+    </div>
+
+    <script src="nazjustine.js"></script>
+  </body>
+</html>
